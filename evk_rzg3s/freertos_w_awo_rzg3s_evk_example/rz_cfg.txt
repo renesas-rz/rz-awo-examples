@@ -780,12 +780,12 @@ FSP Configuration
   Module "I/O Port (r_ioport)"
     Parameter Checking: Default (BSP)
     
-  Module "Timer (r_gtm)"
+  Module "Timer, General Timer (r_gtm)"
     Parameter Checking: Default (BSP)
     
   Module "FreeRTOS Heap 4"
   Module "FreeRTOS Port (rm_freertos_port)"
-  Module "QSPI Flash (r_xspi_qspi)"
+  Module "QSPI (r_xspi_qspi)"
     Parameter Checking: Default (BSP)
     Memory-mapping Support: Prefetch Function: Disable
     
@@ -1210,7 +1210,7 @@ FSP Configuration
       ELC Single Port 3: Output Direction Setting: Output Operation: Disabled
       ELC Single Port 3: Input Direction Setting: Edge Detection: Disabled
       
-    Instance "g_qspi0 QSPI Flash (r_xspi_qspi)"
+    Instance "g_qspi0 QSPI (r_xspi_qspi)"
       General: Name: g_qspi0
       General: unit: 0
       General: Chip Select: Chip Select 0
@@ -1239,7 +1239,7 @@ FSP Configuration
       Extra: Post initialize function: xspi_post_init
       
     Instance "FreeRTOS Port (rm_freertos_port)"
-      Instance "g_timer2 Timer (r_gtm)"
+      Instance "g_timer2 Timer, General Timer (r_gtm)"
         General: Name: g_timer2
         General: Channel: GTM2
         General: Mode: Periodic
@@ -1251,7 +1251,7 @@ FSP Configuration
         Interrupts: Generate at Start: Disable
         Extra Features: GTM Mode: Interval timer mode
         
-      Instance "g_timer0 Timer (r_gtm)"
+      Instance "g_timer0 Timer, General Timer (r_gtm)"
         General: Name: g_timer0
         General: Channel: GTM0
         General: Mode: Periodic
@@ -1264,7 +1264,7 @@ FSP Configuration
         Extra Features: GTM Mode: Interval timer mode
         
     Instance "FreeRTOS Heap 4"
-    Instance "g_periodic_timer_msgq Timer (r_gtm)"
+    Instance "g_periodic_timer_msgq Timer, General Timer (r_gtm)"
       General: Name: g_periodic_timer_msgq
       General: Channel: GTM1
       General: Mode: Periodic
@@ -1276,7 +1276,7 @@ FSP Configuration
       Interrupts: Generate at Start: Disable
       Extra Features: GTM Mode: Interval timer mode
       
-    Instance "g_periodic_timer_sem Timer (r_gtm)"
+    Instance "g_periodic_timer_sem Timer, General Timer (r_gtm)"
       General: Name: g_periodic_timer_sem
       General: Channel: GTM1
       General: Mode: Periodic

@@ -9,7 +9,7 @@
     <option key="#DeviceCommand#" value="R9A08G045S33GBG"/>
     <option key="#RTOS#" value="rtos.awsfreertos"/>
     <option key="#pinconfiguration#" value="R9A08G045S33GBG.pincfg"/>
-    <option key="#FSPVersion#" value="4.0.0"/>
+    <option key="#FSPVersion#" value="4.2.0"/>
     <option key="#ConfigurationFragments#" value="Renesas##BSP##Board##rzg3s_smarc##"/>
     <option key="#SELECTED_TOOLCHAIN#" value="gcc-arm-embedded"/>
     <option key="#ToolchainVersion#" value="13.3.1.arm-13-24"/>
@@ -45,6 +45,7 @@
       <property id="config.bsp.fsp.mcu.canfd.afl_rules" value="128"/>
       <property id="config.bsp.fsp.mcu.canfd.afl_rules_each_chnl" value="64"/>
       <property id="config.bsp.fsp.mcu.sci_uart.max_baud" value="12500000"/>
+      <property id="config.bsp.fsp.mcu.scif_uart.max_baud" value="12500000"/>
       <property id="config.bsp.fsp.mcu.canfd.buffer_ram" value="9728"/>
       <property id="config.bsp.fsp.mcu.spi.max_bitrate" value="25000000"/>
     </config>
@@ -136,73 +137,73 @@
     <node id="board.clock.osc2.display" option="board.clock.osc2.display.value"/>
   </raClockConfiguration>
   <raComponentSelection>
-    <component apiversion="" class="Projects" condition="" group="rzg" subgroup="freertos_blinky_g3s" variant="" vendor="Renesas" version="4.0.0">
+    <component apiversion="" class="Projects" condition="" group="rzg" subgroup="freertos_blinky_g3s" variant="" vendor="Renesas" version="4.2.0">
       <description>Simple application that blinks an LED using FreeRTOS.</description>
-      <originalPack>Renesas.RZG_freertos_blinky_g3s.4.0.0.pack</originalPack>
+      <originalPack>Renesas.RZG_freertos_blinky_g3s.4.2.0.pack</originalPack>
     </component>
-    <component apiversion="" class="Common" condition="" group="all" subgroup="fsp_common" variant="" vendor="Renesas" version="4.0.0">
+    <component apiversion="" class="Common" condition="" group="all" subgroup="fsp_common" variant="" vendor="Renesas" version="4.2.0">
       <description>Board Support Package Common Files</description>
-      <originalPack>Renesas.RZ.4.0.0.pack</originalPack>
+      <originalPack>Renesas.RZ.4.2.0.pack</originalPack>
     </component>
-    <component apiversion="" class="Common" condition="" group="rzg" subgroup="fsp_common" variant="" vendor="Renesas" version="4.0.0">
+    <component apiversion="" class="Common" condition="" group="rzg" subgroup="fsp_common" variant="" vendor="Renesas" version="4.2.0">
       <description>Board Support Package Common Files</description>
-      <originalPack>Renesas.RZG.4.0.0.pack</originalPack>
+      <originalPack>Renesas.RZG.4.2.0.pack</originalPack>
     </component>
-    <component apiversion="" class="HAL Drivers" condition="" group="rzg" subgroup="r_ioport" variant="" vendor="Renesas" version="4.0.0">
+    <component apiversion="" class="HAL Drivers" condition="" group="rzg" subgroup="r_ioport" variant="" vendor="Renesas" version="4.2.0">
       <description>I/O Port</description>
-      <originalPack>Renesas.RZG.4.0.0.pack</originalPack>
+      <originalPack>Renesas.RZG.4.2.0.pack</originalPack>
     </component>
-    <component apiversion="" class="HAL Drivers" condition="" group="rzg" subgroup="r_gtm" variant="" vendor="Renesas" version="4.0.0">
+    <component apiversion="" class="HAL Drivers" condition="" group="rzg" subgroup="r_gtm" variant="" vendor="Renesas" version="4.2.0">
       <description>General Timer</description>
-      <originalPack>Renesas.RZG.4.0.0.pack</originalPack>
+      <originalPack>Renesas.RZG.4.2.0.pack</originalPack>
     </component>
-    <component apiversion="" class="HAL Drivers" condition="" group="rzg" subgroup="r_xspi_qspi" variant="" vendor="Renesas" version="4.0.0">
+    <component apiversion="" class="HAL Drivers" condition="" group="rzg" subgroup="r_xspi_qspi" variant="" vendor="Renesas" version="4.2.0">
       <description>Quad Serial Peripheral Interface Flash on Expanded Serial Peripheral Interface</description>
-      <originalPack>Renesas.RZG.4.0.0.pack</originalPack>
+      <originalPack>Renesas.RZG.4.2.0.pack</originalPack>
     </component>
-    <component apiversion="" class="Middleware" condition="" group="rzg" subgroup="rm_freertos_port" variant="" vendor="Renesas" version="4.0.0">
+    <component apiversion="" class="Middleware" condition="" group="rzg" subgroup="rm_freertos_port" variant="" vendor="Renesas" version="4.2.0">
       <description>FreeRTOS Port</description>
-      <originalPack>Renesas.RZG.4.0.0.pack</originalPack>
+      <originalPack>Renesas.RZG.4.2.0.pack</originalPack>
     </component>
-    <component apiversion="" class="RTOS" condition="" group="FreeRTOS" subgroup="all" variant="" vendor="AWS" version="11.1.0+fsp.4.0.0">
+    <component apiversion="" class="RTOS" condition="" group="FreeRTOS" subgroup="all" variant="" vendor="AWS" version="11.1.0+fsp.4.2.0">
       <description>FreeRTOS</description>
-      <originalPack>Amazon.FreeRTOS-Kernel.11.1.0+fsp.4.0.0.pack</originalPack>
+      <originalPack>Amazon.FreeRTOS-Kernel.11.1.0+fsp.4.2.0.pack</originalPack>
     </component>
-    <component apiversion="" class="CMSIS" condition="" group="CMSIS6" subgroup="CoreM" variant="" vendor="Arm" version="6.1.0+fsp.4.0.0">
+    <component apiversion="" class="CMSIS" condition="" group="CMSIS6" subgroup="CoreM" variant="" vendor="Arm" version="6.1.0+fsp.4.2.0">
       <description>Arm CMSIS Version 6 - Core</description>
-      <originalPack>Arm.CMSIS6.6.1.0+fsp.4.0.0.pack</originalPack>
+      <originalPack>Arm.CMSIS6.6.1.0+fsp.4.2.0.pack</originalPack>
     </component>
-    <component apiversion="" class="Heaps" condition="" group="FreeRTOS" subgroup="heap_4" variant="" vendor="AWS" version="11.1.0+fsp.4.0.0">
+    <component apiversion="" class="Heaps" condition="" group="FreeRTOS" subgroup="heap_4" variant="" vendor="AWS" version="11.1.0+fsp.4.2.0">
       <description>FreeRTOS - Memory Management - Heap 4</description>
-      <originalPack>Amazon.FreeRTOS-Kernel.11.1.0+fsp.4.0.0.pack</originalPack>
+      <originalPack>Amazon.FreeRTOS-Kernel.11.1.0+fsp.4.2.0.pack</originalPack>
     </component>
-    <component apiversion="" class="BSP" condition="" group="rzg3s" subgroup="device" variant="R9A08G045S33GBG" vendor="Renesas" version="4.0.0">
+    <component apiversion="" class="BSP" condition="" group="rzg3s" subgroup="device" variant="R9A08G045S33GBG" vendor="Renesas" version="4.2.0">
       <description>Board support package for R9A08G045S33GBG</description>
-      <originalPack>Renesas.RZG_mcu_rzg3s.4.0.0.pack</originalPack>
+      <originalPack>Renesas.RZG_mcu_rzg3s.4.2.0.pack</originalPack>
     </component>
-    <component apiversion="" class="BSP" condition="" group="rzg3s" subgroup="device" variant="" vendor="Renesas" version="4.0.0">
+    <component apiversion="" class="BSP" condition="" group="rzg3s" subgroup="device" variant="" vendor="Renesas" version="4.2.0">
       <description>Board support package for RZG3S</description>
-      <originalPack>Renesas.RZG_mcu_rzg3s.4.0.0.pack</originalPack>
+      <originalPack>Renesas.RZG_mcu_rzg3s.4.2.0.pack</originalPack>
     </component>
-    <component apiversion="" class="BSP" condition="" group="rzg3s" subgroup="fsp" variant="" vendor="Renesas" version="4.0.0">
+    <component apiversion="" class="BSP" condition="" group="rzg3s" subgroup="fsp" variant="" vendor="Renesas" version="4.2.0">
       <description>Board support package for RZ/G3S - FSP Data</description>
-      <originalPack>Renesas.RZG_mcu_rzg3s.4.0.0.pack</originalPack>
+      <originalPack>Renesas.RZG_mcu_rzg3s.4.2.0.pack</originalPack>
     </component>
-    <component apiversion="" class="BSP" condition="" group="Board" subgroup="rzg3s_smarc" variant="" vendor="Renesas" version="4.0.0">
+    <component apiversion="" class="BSP" condition="" group="Board" subgroup="rzg3s_smarc" variant="" vendor="Renesas" version="4.2.0">
       <description>Evaluation Kit RZ/G3S Support Files (RZ/G3S)</description>
-      <originalPack>Renesas.RZG_board_rzg3s_smarc.4.0.0.pack</originalPack>
+      <originalPack>Renesas.RZG_board_rzg3s_smarc.4.2.0.pack</originalPack>
     </component>
-    <component apiversion="" class="HAL Drivers" condition="" group="rzg" subgroup="r_canfd" variant="" vendor="Renesas" version="4.0.0">
+    <component apiversion="" class="HAL Drivers" condition="" group="rzg" subgroup="r_canfd" variant="" vendor="Renesas" version="4.2.0">
       <description>Controller Area Network - Flexible Data</description>
-      <originalPack>Renesas.RZG.4.0.0.pack</originalPack>
+      <originalPack>Renesas.RZG.4.2.0.pack</originalPack>
     </component>
-    <component apiversion="" class="HAL Drivers" condition="" group="rzg" subgroup="r_riic_master" variant="" vendor="Renesas" version="4.0.0">
+    <component apiversion="" class="HAL Drivers" condition="" group="rzg" subgroup="r_riic_master" variant="" vendor="Renesas" version="4.2.0">
       <description>I2C Master Interface</description>
-      <originalPack>Renesas.RZG.4.0.0.pack</originalPack>
+      <originalPack>Renesas.RZG.4.2.0.pack</originalPack>
     </component>
-    <component apiversion="" class="HAL Drivers" condition="" group="rzg" subgroup="r_scif_uart" variant="" vendor="Renesas" version="4.0.0">
+    <component apiversion="" class="HAL Drivers" condition="" group="rzg" subgroup="r_scif_uart" variant="" vendor="Renesas" version="4.2.0">
       <description>SCIF UART</description>
-      <originalPack>Renesas.RZG.4.0.0.pack</originalPack>
+      <originalPack>Renesas.RZG.4.2.0.pack</originalPack>
     </component>
   </raComponentSelection>
   <raElcConfiguration/>
@@ -311,7 +312,7 @@
       <property id="module.driver.rzg.xspi_qspi.pre_init" value="xspi_pre_init"/>
       <property id="module.driver.rzg.xspi_qspi.post_init" value="xspi_post_init"/>
     </module>
-    <module id="module.driver.rzg.timer_on_gtm.100534113">
+    <module id="module.driver.rzg.timer_on_gtm.1630008357">
       <property id="module.driver.rzg.timer.name" value="g_timer0"/>
       <property id="module.driver.rzg.timer.channel" value="enum.mcu.gtm.channels.0"/>
       <property id="module.driver.rzg.timer.mode" value="module.driver.rzg.timer.mode.mode_periodic"/>
@@ -323,7 +324,7 @@
       <property id="module.driver.rzg.timer.int.generateatstart" value="module.driver.rzg.timer.int.generateatstart.0"/>
       <property id="module.driver.rzg.timer.direction" value="module.driver.rzg.timer.direction.0"/>
     </module>
-    <module id="module.driver.rzg.timer_on_gtm.1221214047">
+    <module id="module.driver.rzg.timer_on_gtm.1135607918">
       <property id="module.driver.rzg.timer.name" value="g_periodic_timer_msgq"/>
       <property id="module.driver.rzg.timer.channel" value="enum.mcu.gtm.channels.1"/>
       <property id="module.driver.rzg.timer.mode" value="module.driver.rzg.timer.mode.mode_periodic"/>
@@ -335,7 +336,7 @@
       <property id="module.driver.rzg.timer.int.generateatstart" value="module.driver.rzg.timer.int.generateatstart.0"/>
       <property id="module.driver.rzg.timer.direction" value="module.driver.rzg.timer.direction.0"/>
     </module>
-    <module id="module.driver.rzg.timer_on_gtm.1197789106">
+    <module id="module.driver.rzg.timer_on_gtm.2061641214">
       <property id="module.driver.rzg.timer.name" value="g_periodic_timer_sem"/>
       <property id="module.driver.rzg.timer.channel" value="enum.mcu.gtm.channels.1"/>
       <property id="module.driver.rzg.timer.mode" value="module.driver.rzg.timer.mode.mode_periodic"/>
@@ -347,7 +348,7 @@
       <property id="module.driver.rzg.timer.int.generateatstart" value="module.driver.rzg.timer.int.generateatstart.0"/>
       <property id="module.driver.rzg.timer.direction" value="module.driver.rzg.timer.direction.0"/>
     </module>
-    <module id="module.driver.rzg.uart_on_scif_uart.194247703">
+    <module id="module.driver.rzg.uart_on_scif_uart.1281048559">
       <property id="module.driver.rzg.uart.name" value="g_uart0"/>
       <property id="module.driver.rzg.uart.channel" value="0"/>
       <property id="module.driver.rzg.uart.data_bits" value="module.driver.rzg.uart.data_bits.data_bits_8"/>
@@ -370,7 +371,7 @@
       <property id="module.driver.rzg.uart.rxi_ipl" value="14"/>
       <property id="module.driver.rzg.uart.txi_ipl" value="14"/>
     </module>
-    <module id="module.driver.rzg.i2c_on_iic_master.786754174">
+    <module id="module.driver.rzg.i2c_on_iic_master.529601099">
       <property id="module.driver.rzg.i2c_master.name" value="g_i2c_greenpack"/>
       <property id="module.driver.rzg.i2c_master.channel" value="1"/>
       <property id="module.driver.rzg.i2c_master.rate" value="module.driver.rzg.i2c_master.rate.rate_standard"/>
@@ -386,7 +387,7 @@
       <property id="module.driver.rzg.i2c_master.p_callback" value="i2c_greenpack_callback"/>
       <property id="module.driver.rzg.i2c_master.ipl" value="12"/>
     </module>
-    <module id="module.driver.rzg.i2c_on_iic_master.528816234">
+    <module id="module.driver.rzg.i2c_on_iic_master.446061511">
       <property id="module.driver.rzg.i2c_master.name" value="g_i2c_pmic"/>
       <property id="module.driver.rzg.i2c_master.channel" value="1"/>
       <property id="module.driver.rzg.i2c_master.rate" value="module.driver.rzg.i2c_master.rate.rate_standard"/>
@@ -402,7 +403,7 @@
       <property id="module.driver.rzg.i2c_master.p_callback" value="i2c_pmic_callback"/>
       <property id="module.driver.rzg.i2c_master.ipl" value="12"/>
     </module>
-    <module id="module.driver.rzg.canfd_on_canfd.835077592">
+    <module id="module.driver.rzg.canfd_on_canfd.1618305945">
       <property id="module.driver.rzg.canfd.name" value="g_canfd_ch0"/>
       <property id="module.driver.rzg.canfd.channel" value="0"/>
       <property id="module.driver.rzg.canfd.bitrate.automatic.clock_source_freq" value="0"/>
@@ -426,7 +427,7 @@
       <property id="module.driver.rzg.canfd.txmb_merge_mode" value="module.driver.rzg.canfd.txmb_merge_mode.disable"/>
       <property id="module.driver.rzg.canfd.afl_array" value="p_canfd_ch0_afl"/>
     </module>
-    <module id="module.driver.rzg.canfd_on_canfd.571387164">
+    <module id="module.driver.rzg.canfd_on_canfd.1056111544">
       <property id="module.driver.rzg.canfd.name" value="g_canfd_ch1"/>
       <property id="module.driver.rzg.canfd.channel" value="1"/>
       <property id="module.driver.rzg.canfd.bitrate.automatic.clock_source_freq" value="0"/>
@@ -450,13 +451,13 @@
       <property id="module.driver.rzg.canfd.txmb_merge_mode" value="module.driver.rzg.canfd.txmb_merge_mode.disable"/>
       <property id="module.driver.rzg.canfd.afl_array" value="p_canfd_ch1_afl"/>
     </module>
-    <object id="rtos.awsfreertos.object.queue.657153480">
+    <object id="rtos.awsfreertos.object.queue.255482014">
       <property id="rtos.awsfreertos.object.queue.symbol" value="g_queue"/>
       <property id="rtos.awsfreertos.object.queue.item_size" value="15"/>
       <property id="rtos.awsfreertos.object.queue.queue_length" value="4"/>
       <property id="rtos.awsfreertos.object.queue.allocation" value="rtos.awsfreertos.object.queue.allocation.static"/>
     </object>
-    <object id="rtos.awsfreertos.object.binary_semaphore.48485417">
+    <object id="rtos.awsfreertos.object.binary_semaphore.1706569047">
       <property id="rtos.awsfreertos.object.binary_semaphore.symbol" value="g_binary_semaphore"/>
       <property id="rtos.awsfreertos.object.binary_semaphore.allocation" value="rtos.awsfreertos.object.binary_semaphore.allocation.static"/>
     </object>
@@ -465,16 +466,16 @@
       <stack module="module.driver.rzg.qspi_on_xspi_qspi.0"/>
       <stack module="module.middleware.rzg.rm_freertos_port.0">
         <stack module="module.driver.rzg.timer_on_gtm.2" requires="module.middleware.rzg.rm_freertos_port.requires.gtm.ticker"/>
-        <stack module="module.driver.rzg.timer_on_gtm.100534113" requires="module.middleware.rzg.rm_freertos_port.requires.gtm.freerun"/>
+        <stack module="module.driver.rzg.timer_on_gtm.1630008357" requires="module.middleware.rzg.rm_freertos_port.requires.gtm.freerun"/>
       </stack>
       <stack module="module.freertos.heap.4.4"/>
-      <stack module="module.driver.rzg.timer_on_gtm.1221214047"/>
-      <stack module="module.driver.rzg.timer_on_gtm.1197789106"/>
-      <stack module="module.driver.rzg.uart_on_scif_uart.194247703"/>
-      <stack module="module.driver.rzg.i2c_on_iic_master.786754174"/>
-      <stack module="module.driver.rzg.i2c_on_iic_master.528816234"/>
-      <stack module="module.driver.rzg.canfd_on_canfd.835077592"/>
-      <stack module="module.driver.rzg.canfd_on_canfd.571387164"/>
+      <stack module="module.driver.rzg.timer_on_gtm.1135607918"/>
+      <stack module="module.driver.rzg.timer_on_gtm.2061641214"/>
+      <stack module="module.driver.rzg.uart_on_scif_uart.1281048559"/>
+      <stack module="module.driver.rzg.i2c_on_iic_master.529601099"/>
+      <stack module="module.driver.rzg.i2c_on_iic_master.446061511"/>
+      <stack module="module.driver.rzg.canfd_on_canfd.1618305945"/>
+      <stack module="module.driver.rzg.canfd_on_canfd.1056111544"/>
     </context>
     <context id="rtos.awsfreertos.thread.0">
       <property id="_symbol" value="blinky_thread"/>
@@ -485,7 +486,7 @@
       <property id="rtos.awsfreertos.thread.allocation" value="rtos.awsfreertos.thread.allocation.dynamic"/>
       <property id="rtos.awsfreertos.thread.secure_context" value="rtos.awsfreertos.thread.secure_context.enable"/>
     </context>
-    <context id="rtos.awsfreertos.thread.1961469271">
+    <context id="rtos.awsfreertos.thread.1548847094">
       <property id="_symbol" value="sender_task"/>
       <property id="rtos.awsfreertos.thread.name" value="Sender Task"/>
       <property id="rtos.awsfreertos.thread.stack" value="1024"/>
@@ -494,7 +495,7 @@
       <property id="rtos.awsfreertos.thread.allocation" value="rtos.awsfreertos.thread.allocation.static"/>
       <property id="rtos.awsfreertos.thread.secure_context" value="rtos.awsfreertos.thread.secure_context.enable"/>
     </context>
-    <context id="rtos.awsfreertos.thread.1795921613">
+    <context id="rtos.awsfreertos.thread.1394614781">
       <property id="_symbol" value="receiver_task"/>
       <property id="rtos.awsfreertos.thread.name" value="Receiver Task"/>
       <property id="rtos.awsfreertos.thread.stack" value="1024"/>
@@ -503,7 +504,7 @@
       <property id="rtos.awsfreertos.thread.allocation" value="rtos.awsfreertos.thread.allocation.dynamic"/>
       <property id="rtos.awsfreertos.thread.secure_context" value="rtos.awsfreertos.thread.secure_context.enable"/>
     </context>
-    <context id="rtos.awsfreertos.thread.328643135">
+    <context id="rtos.awsfreertos.thread.1730727600">
       <property id="_symbol" value="semaphore_task"/>
       <property id="rtos.awsfreertos.thread.name" value="Semaphore Task"/>
       <property id="rtos.awsfreertos.thread.stack" value="1024"/>
@@ -512,7 +513,7 @@
       <property id="rtos.awsfreertos.thread.allocation" value="rtos.awsfreertos.thread.allocation.dynamic"/>
       <property id="rtos.awsfreertos.thread.secure_context" value="rtos.awsfreertos.thread.secure_context.enable"/>
     </context>
-    <context id="rtos.awsfreertos.thread.1820840468">
+    <context id="rtos.awsfreertos.thread.667242848">
       <property id="_symbol" value="awo_task"/>
       <property id="rtos.awsfreertos.thread.name" value="AWO Task"/>
       <property id="rtos.awsfreertos.thread.stack" value="1024"/>
@@ -521,7 +522,7 @@
       <property id="rtos.awsfreertos.thread.allocation" value="rtos.awsfreertos.thread.allocation.static"/>
       <property id="rtos.awsfreertos.thread.secure_context" value="rtos.awsfreertos.thread.secure_context.enable"/>
     </context>
-    <context id="rtos.awsfreertos.thread.86002664">
+    <context id="rtos.awsfreertos.thread.778975857">
       <property id="_symbol" value="canfd_task"/>
       <property id="rtos.awsfreertos.thread.name" value="CANFD Task"/>
       <property id="rtos.awsfreertos.thread.stack" value="1024"/>

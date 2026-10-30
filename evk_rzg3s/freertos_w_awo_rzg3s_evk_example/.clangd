@@ -1,1 +1,1 @@
-CompileFlags: {CompilationDatabase: Debug}
+CompileFlags: {BuiltinHeaders: QueryDriver, CompilationDatabase: Debug}
