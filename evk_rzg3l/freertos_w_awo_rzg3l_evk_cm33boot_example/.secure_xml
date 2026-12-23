@@ -9,8 +9,8 @@
     <option key="#DeviceCommand#" value="R9A08G046L46GBG_CM33_0"/>
     <option key="#RTOS#" value="rtos.awsfreertos"/>
     <option key="#pinconfiguration#" value="R9A08G046L46GBG.pincfg"/>
-    <option key="#FSPVersion#" value="4.2.0"/>
-    <option key="#ConfigurationFragments#" value="Renesas##BSP##Board##rzg3l_evk_tfaboot##|Renesas##BSP##Board##rzg3l_evk_cm33coldboot##"/>
+    <option key="#FSPVersion#" value="4.3.0"/>
+    <option key="#ConfigurationFragments#" value="Renesas##BSP##Board##rzg3l_evk_cm33coldboot##"/>
     <option key="#SELECTED_TOOLCHAIN#" value="gcc-arm-embedded"/>
     <option key="#ToolchainVersion#" value="13.3.1.arm-13-24"/>
   </generalSettings>

@@ -977,7 +977,6 @@ FSP Configuration
     Optional Functions: uxTaskPriorityGet() Function: Enabled
     Optional Functions: vTaskDelete() Function: Enabled
     Optional Functions: vTaskSuspend() Function: Enabled
-    Optional Functions: xResumeFromISR() Function: Enabled
     Optional Functions: vTaskDelayUntil() Function: Enabled
     Optional Functions: vTaskDelay() Function: Enabled
     Optional Functions: xTaskGetSchedulerState() Function: Enabled
@@ -985,7 +984,6 @@ FSP Configuration
     Optional Functions: uxTaskGetStackHighWaterMark() Function: Disabled
     Optional Functions: xTaskGetIdleTaskHandle() Function: Disabled
     Optional Functions: eTaskGetState() Function: Disabled
-    Optional Functions: xEventGroupSetBitFromISR() Function: Enabled
     Optional Functions: xTimerPendFunctionCall() Function: Enabled
     Optional Functions: xTaskAbortDelay() Function: Disabled
     Optional Functions: xTaskGetHandle() Function: Disabled

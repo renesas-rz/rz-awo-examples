@@ -977,7 +977,6 @@ FSP Configuration
     Optional Functions: uxTaskPriorityGet() Function: Enabled
     Optional Functions: vTaskDelete() Function: Enabled
     Optional Functions: vTaskSuspend() Function: Enabled
-    Optional Functions: xResumeFromISR() Function: Enabled
     Optional Functions: vTaskDelayUntil() Function: Enabled
     Optional Functions: vTaskDelay() Function: Enabled
     Optional Functions: xTaskGetSchedulerState() Function: Enabled
@@ -985,7 +984,6 @@ FSP Configuration
     Optional Functions: uxTaskGetStackHighWaterMark() Function: Disabled
     Optional Functions: xTaskGetIdleTaskHandle() Function: Disabled
     Optional Functions: eTaskGetState() Function: Disabled
-    Optional Functions: xEventGroupSetBitFromISR() Function: Enabled
     Optional Functions: xTimerPendFunctionCall() Function: Enabled
     Optional Functions: xTaskAbortDelay() Function: Disabled
     Optional Functions: xTaskGetHandle() Function: Disabled
@@ -1058,20 +1056,6 @@ FSP Configuration
       ELC Single Port 3: Output Direction Setting: Output Operation: Disabled
       ELC Single Port 3: Input Direction Setting: Edge Detection: Disabled
       
-    Instance "FreeRTOS Port (rm_freertos_port)"
-      Instance "g_timer2 Timer, General Timer (r_gtm)"
-        General: Name: g_timer2
-        General: Channel: GTM2
-        General: Mode: Periodic
-        General: Period: 1000
-        General: Period Unit: Hertz
-        General: Count Source: P0CLK
-        Interrupts: Callback: NULL
-        Interrupts: Underflow Interrupt Priority: 255
-        Interrupts: Generate at Start: Disable
-        Extra Features: GTM Mode: Interval timer mode
-        
-    Instance "FreeRTOS Heap 4"
     Instance "g_qspi0 QSPI (r_xspi_qspi)"
       General: Name: g_qspi0
       General: unit: 0
@@ -1100,6 +1084,20 @@ FSP Configuration
       Extra: Pre initialize function: xspi_pre_init
       Extra: Post initialize function: xspi_post_init
       
+    Instance "FreeRTOS Port (rm_freertos_port)"
+      Instance "g_timer2 Timer, General Timer (r_gtm)"
+        General: Name: g_timer2
+        General: Channel: GTM2
+        General: Mode: Periodic
+        General: Period: 1000
+        General: Period Unit: Hertz
+        General: Count Source: P0CLK
+        Interrupts: Callback: NULL
+        Interrupts: Underflow Interrupt Priority: 255
+        Interrupts: Generate at Start: Disable
+        Extra Features: GTM Mode: Interval timer mode
+        
+    Instance "FreeRTOS Heap 4"
     Instance "g_uart0 UART (r_scif_uart)"
       General: Name: g_uart0
       General: Channel: 0

@@ -35,7 +35,7 @@ void xspi_open (void)
 {
     uint32_t dat = 0;
 
-	// Fix an issue where Linux changes XSPI_CKP, XSPI_CS0#, and XSPI_RST0# to port mode. 
+    // Fix an issue where Linux changes XSPI_CKP, XSPI_CS0#, and XSPI_RST0# to port mode.
     R_GPIO->PMC_35 = 0x1F;
 
     /*** Initialize TZC-400 for xSPI ***/
@@ -108,7 +108,8 @@ void xspi_open (void)
 /*******************************************************************************************************************//**
  * @brief  Pre-initialize function for r_xspi_qspi driver
  *
- * Specify this function to "Extra->Pre initialize function" of the SmartCconfigurator property of the r_xspi_qspi driver.
+ * Specify this function to "Extra->Pre initialize function" of the SmartCconfigurator property of the r_xspi_qspi
+ * driver.
  *
  **********************************************************************************************************************/
 fsp_err_t xspi_pre_init (spi_flash_api_t const * p_api, xspi_qspi_instance_ctrl_t * p_ctrl)
@@ -122,7 +123,8 @@ fsp_err_t xspi_pre_init (spi_flash_api_t const * p_api, xspi_qspi_instance_ctrl_
 /*******************************************************************************************************************//**
  * @brief  Post-initialize function for r_xspi_qspi driver
  *
- * Specify this function to "Extra->Post initialize function" of the SmartCconfigurator property of the r_xspi_qspi driver.
+ * Specify this function to "Extra->Post initialize function" of the SmartCconfigurator property of the r_xspi_qspi
+ * driver.
  *
  **********************************************************************************************************************/
 fsp_err_t xspi_post_init (spi_flash_api_t const * p_api, xspi_qspi_instance_ctrl_t * p_ctrl)

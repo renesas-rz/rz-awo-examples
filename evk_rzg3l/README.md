@@ -18,6 +18,7 @@ This material shows how to set up and invoke AWO Example Program for RZ/G3L.
     - [CM33 sample project setup for CM33 cold boot](#cm33-sample-project-setup-for-cm33-cold-boot)
     - [Set up the board for CM33 cold boot and xSPI boot mode](#set-up-the-board-for-cm33-cold-boot-and-xspi-boot-mode)
   - [CM33 Sample Program Invocation](#cm33-sample-program-invocation)
+  - [Assignment of peripherals](#assignment-of-peripherals)
 
 ## Getting Started
 ### Sample Projects
@@ -31,14 +32,14 @@ This material shows how to set up and invoke AWO Example Program for RZ/G3L.
 |Hardware|Version|
 |----|----|
 |[RZ/G3L-EVKIT](https://www.renesas.com/en/design-resources/boards-kits/rz-g3l-evkit)|-|
-|[Segger J-link](https://www.segger.com/products/debug-probes/j-link/)| J-Link BASE v11.0 (J-Link DLL v9.44) |
+|[Segger J-link](https://www.segger.com/products/debug-probes/j-link/)| J-Link BASE v11.0 (J-Link DLL v9.70) |
 
 
 |Software|Version|
 |----|----|
-|e<sup>2</sup> studio|2026-07 (26.07.0)|
+|e<sup>2</sup> studio|2026-10 (26.10.0)|
 |GNU ARM Embedded 13.3-Rel1|13.3.1.arm-13-24|
-|RZ FSP|4.2.0|
+|RZ FSP|4.3.0|
 |Tera Term|-|
 
 
@@ -103,7 +104,7 @@ The **freertos_w_awo_rzg3l_evk_ca55boot_example** outputs the message tranfer pr
 | Setting | OFF | OFF | ON | **ON** | OFF | OFF |
 
 ### CM33 sample project setup for CA55 cold boot
-1. Open e2 studio 2026-07, import **freertos_w_awo_rzg3l_evk_ca55boot_example** from this repo to your workspace.
+1. Open e2 studio 2026-10, import **freertos_w_awo_rzg3l_evk_ca55boot_example** from this repo to your workspace.
 2. Build the project. The following files should be generated in Debug and/or Release directory in accordance with the active Build Configuration if there is no build failures.
 - freertos_w_awo_rzg3l_evk_ca55boot_example.elf
 - freertos_w_awo_rzg3l_evk_ca55boot_example.srec
@@ -219,7 +220,7 @@ The **freertos_w_awo_rzg3l_evk_cm33boot_example** outputs the message tranfer pr
 | Setting | OFF | OFF | ON | **ON** | OFF | OFF |
 
 ### CM33 sample project setup for CM33 cold boot
-1. Open e2 studio 2026-07, import **freertos_w_awo_rzg3l_evk_cm33boot_example** from this repo to your workspace.
+1. Open e2 studio 2026-10, import **freertos_w_awo_rzg3l_evk_cm33boot_example** from this repo to your workspace.
 2. Build the project. The following files should be generated in Debug and/or Release directory in accordance with the active Build Configuration if there is no build failures.
 - freertos_w_awo_rzg3l_evk_cm33boot_example.elf
 - freertos_w_awo_rzg3l_evk_cm33boot_example.srec
@@ -378,3 +379,11 @@ NOTICE:  BL2: Booting BL31
 [   35.129965] PM: suspend exit
 root@smarc-rzg3l:~#
 ```
+
+## Assignment of peripherals
+
+The following table shows the expected assignment of peripherals to the FreeRTOS (CM33) in this example project, while all other devices remain assigned to the Linux (CA55) side.
+
+| Peripherals | Main core (CA55) | Sub core (CM33) | Remarks |
+|-------------|------------------|-----------------|---------|
+| GTM  | ch0-1 | ch2 | 0002-Set-OSTM2-as-critical-clock.patch |

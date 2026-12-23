@@ -29,6 +29,8 @@ void R_BSP_WarmStart (bsp_warm_start_event_t event)
 {
     if (BSP_WARM_START_RESET == event)
     {
+        /* After reset, execution reaches here before initialization of the C runtime environment, clock and IRQs.
+         * Perform any required processing here at this stage. */
     }
 
     if (BSP_WARM_START_POST_C == event)
